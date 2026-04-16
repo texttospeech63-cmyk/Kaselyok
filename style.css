@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: radial-gradient(circle at top,#1e3a8a,#0f172a);
+  color: white;
+}
+
+.hidden { display:none; }
+
+/* LOGIN */
+.login {
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+.login input {
+  margin:5px;
+  padding:10px;
+  border-radius:10px;
+}
+
+.login button {
+  margin:5px;
+  padding:10px;
+  background:#22c55e;
+  border:none;
+  border-radius:10px;
+}
+
+/* APP */
+.app {
+  max-width:420px;
+  margin:auto;
+  padding:20px;
+}
+
+/* CARD ANIMATION */
+.card {
+  position:relative;
+  background: linear-gradient(135deg,#111827,#1f2937);
+  padding:25px;
+  border-radius:25px;
+  text-align:center;
+  overflow:hidden;
+  animation: float 4s infinite ease-in-out;
+}
+
+.card .glow {
+  position:absolute;
+  width:200px;
+  height:200px;
+  background:rgba(59,130,246,0.4);
+  filter:blur(60px);
+  top:-50px;
+  left:-50px;
+}
+
+@keyframes float {
+  0%{transform:translateY(0)}
+  50%{transform:translateY(-10px)}
+  100%{transform:translateY(0)}
+}
+
+/* INVEST */
+.invest {
+  margin-top:10px;
+  background:#111827;
+  padding:15px;
+  border-radius:15px;
+}
+
+input,select {
+  width:100%;
+  padding:10px;
+  margin-top:10px;
+  border-radius:10px;
+  border:none;
+  background:#1f2937;
+  color:white;
+}
+
+.row {
+  display:flex;
+  gap:10px;
+  margin-top:10px;
+}
+
+button {
+  flex:1;
+  padding:10px;
+  border-radius:10px;
+  border:none;
+  cursor:pointer;
+}
+
+button:first-child { background:#22c55e; }
+button:last-child { background:#ef4444; }

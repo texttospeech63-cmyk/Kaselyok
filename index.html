@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wallet Cloud Bank</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="login" class="login">
+  <h2>🏦 Wallet Cloud Bank</h2>
+  <input id="email" placeholder="Email">
+  <input id="password" type="password" placeholder="Password">
+  <button onclick="register()">Register</button>
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- APP -->
+<div id="app" class="app hidden">
+
+  <h1>💳 Cloud Bank</h1>
+
+  <!-- ANIMATED CARD -->
+  <div class="card">
+    <div class="glow"></div>
+    <h2 id="balance">0 $</h2>
+    <p>Balance</p>
+  </div>
+
+  <!-- INVEST PANEL -->
+  <div class="invest">
+    <h3>📈 Investments</h3>
+    <p id="investValue">0 $</p>
+    <button onclick="simulateInvest()">+ Simulate Growth</button>
+  </div>
+
+  <input id="amount" type="number" placeholder="Amount">
+
+  <select id="category">
+    <option>Food</option>
+    <option>Transport</option>
+    <option>Stocks</option>
+    <option>Other</option>
+  </select>
+
+  <div class="row">
+    <button onclick="add('income')">Income</button>
+    <button onclick="add('expense')">Expense</button>
+  </div>
+
+  <canvas id="chart"></canvas>
+
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
